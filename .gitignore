@@ -1,0 +1,10 @@
+# Bỏ qua môi trường ảo (Virtual Environment)
+.venv/
+__pycache__/
+*.pyc
+
+# Bỏ qua checkpoints và báo cáo
+checkpoints/
+report/
+*.log
+*.zip
